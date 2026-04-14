@@ -1,0 +1,1039 @@
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+          font-family: "Jost", sans-serif;
+}
+
+.banner{
+    float: left;
+    width: 100%;
+    background-image: url(../images/bnr-img.jki.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+}
+
+.up-box1{
+    float: left;
+    width: 100%;
+    background-image: url(../images/up-background.jj.png);
+    background-repeat: no-repeat;
+}
+
+.container{
+    max-width: 1170px;
+    margin: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.up-sml1{
+    float: left;
+    width: 96%;
+}
+
+.up-sml2{
+    float: left;
+    width: 40px;
+    height: 40px;
+    border-radius: 40px;
+    background-color: white;
+       margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.up-text1{
+    float: left;
+    width: 100%;
+    font-size: 20px;
+    color: white;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.up-text2{
+    float: left;
+    width: auto;
+    font-size: 25px;
+  margin-left: 13px;
+}
+
+.header{
+    float: left;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.696);
+}
+
+.h-box1{
+    float: left;
+    width: 100%;
+    border-bottom: 1px solid black;
+}
+
+.h-sml1{
+    float: left;
+    width: 25%;
+}
+
+.h-sml2{
+    float: right;
+    width: auto;
+}
+
+.h-text1{
+    float: left;
+    width: 100%;
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: rgb(97, 97, 97);
+}
+
+.h-text2{
+    float: left;
+    width: 100%;
+    font-size: 15px;
+        color: rgb(97, 97, 97);
+        margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.h-text2 a{
+text-decoration: none;
+color: black;
+}
+
+.h-text2 a:hover{
+    color: blue;
+}
+
+.h-sml2 ul{
+    float: left;
+    width: 100%;
+    font-size: 15px;
+       margin-top: 10px;
+    margin-bottom: 10px;
+    }
+
+.h-sml2 ul li{
+    display: inline-block;
+    padding-left: 20px;
+}    
+
+.h-box2{
+    float: left;
+    width: 100%;
+}
+
+.h-sml3{
+    float: left;
+    width: 50%;
+}
+
+.logo{
+    float: left;
+    width: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.logo img{
+    float: left;
+    width: 90%;
+}
+
+.h-menu{
+    float: left;
+    width: 50%;
+}
+
+.h-menu ul{
+    float: left;
+    width: auto;
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.h-menu ul li{
+    display: inline-block;
+    padding-left: 15px;
+}
+
+.h-menu ul li a{
+    text-decoration: none;
+    color: black;
+    transition: 0.5s;
+}
+
+.h-menu ul li a:hover{
+    color: rgb(255, 0, 81);
+}
+
+.h-icons{
+    float: right;
+    width: auto;
+}
+
+.h-icons ul{
+    float: left;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.h-icons ul li{
+    display: inline-block;
+    padding-left: 20px;
+}
+.h-icons li i{
+    font-size: 20px;
+}
+
+
+.bnr-box3{
+    float: left;
+    width: 50%;
+     margin-top: 200px;
+     margin-bottom: 250px;
+}
+
+.bnr-text1{
+    float: left;
+    width: 100%;
+    font-size: 120px;
+    line-height: 90px;
+       text-align: center;
+}
+
+.spn1{
+    color: rgb(255, 0, 81);
+}
+
+.bnr-text2{
+    float: left;
+    width: 100%;
+    font-size: 50px;
+    letter-spacing: 90px;
+    margin-left: 114px;
+}
+
+.bnr-text3{
+    float: left;
+    width: 100%;
+    font-size: 16px;
+    text-align: center;
+    line-height: 24px;
+    margin-top: 10px;
+}
+
+.btn1{
+    border: none;
+    color: white;
+    background-color: rgb(255, 0, 81);
+    font-size: 20px;
+    padding: 12px 20px 12px 20px;
+    margin-top: 50px;
+    margin-left: 215px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.btn1:hover{
+background-color: white;
+color: rgb(255, 0, 81);
+}
+
+.section1-bg{
+    float: left;
+    width: 100%;
+    background-image: url(../images/fuul-bg.jhfu.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.m-section1{
+    float: left;
+    width: 100%;
+    background-color: white;
+   margin-top: -50px;
+       position: relative;
+    z-index: 999;
+    margin-bottom: -50px;
+    }
+
+.sec1-mainbox1{
+    float: left;
+    width: 100%;
+        background-color: white;
+    }
+
+.box1{
+    float: left;
+    width: 33%;
+        position: relative;
+        transition: 0.5s;
+}
+
+.box1:hover{
+    background-color: rgb(110, 206, 251);
+}
+
+.box1-sml1{
+    float: left;
+    width: 125px;
+    height: 125px;
+    text-align: center;
+    border-radius: 125px;
+    background-color: white;
+    position: absolute;
+    top: -50px;
+    left: 125px;
+    transition: 0.5s;
+}
+
+.box1-sml1:hover{
+    background-color: rgb(255, 0, 81);
+    }
+
+.box1-sml1 i{
+    font-size: 50px;
+    color: rgb(82, 81, 81);
+    padding-left: 25px;
+    padding-top: 30px;
+        transition: 0.5s;
+        padding-bottom: 40px;
+        padding-right: 25px;
+}
+
+.box1-sml1 i:hover{
+    color: white;
+}
+
+
+.box1-text1{
+    float: left;
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    margin-top: 65px;
+}
+
+.box1-text2{
+    float: left;
+    width: 100%;
+    text-align: center;
+    font-size: 16px;
+}
+
+.mainbox2{
+float: left;
+width: 100%;
+background-color: white;
+margin-top: 100px;
+margin-bottom: 80px;
+}
+
+.box21{
+    float: left;
+    width: 45%;
+    margin-left: 38px;
+    background-image: url(../images/box2-bg1.dt.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.box22{
+    float: left;
+    width: 45%;
+        margin-left: 38px;
+    background-image: url(../images/box2-bg2.pubg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.box2-text1{
+    float: left;
+    width: 100%;
+    font-size: 48px;
+    line-height: 40px;
+       margin-left: 40px;
+       margin-top: 40px;
+}
+
+.spn2{
+    color: rgb(255, 0, 81);
+}
+
+.box2-text2{
+    float: left;
+    width: 100%;
+    font-size: 16px;
+       margin-left: 40px;
+       margin-top: 10px;
+       line-height: 24px;
+       color: rgb(93, 93, 93);
+}
+
+.btn2{
+    border: none;
+    color: white;
+    background-color: rgb(255, 0, 81);
+    font-size: 20px;
+    padding: 12px 20px 12px 20px;
+    margin-top: 30px;
+    cursor: pointer;
+    margin-left: 40px;
+    margin-bottom: 30px;
+    transition: 0.5s;
+}
+
+.btn2:hover{
+    background-color: white;
+    color: rgb(255, 0, 81);
+}
+
+.mainbox3{
+    float: left;
+    width: 100%;
+    background-color: white;
+    margin-bottom: 50px;
+}
+
+.box3-text1{
+    float: left;
+    width: 100%;
+    font-size: 25px;
+    text-align: center;
+}
+
+.box3-text2{
+    float: left;
+    width: 100%;
+    font-size: 16px;
+    text-align: center;
+}
+
+.m-box31{
+    float: left;
+    width: 100%;
+    margin-top: 25px;
+}
+
+.box31{
+    float: left;
+    width: 21%;
+    margin-left: 36px;
+    margin-bottom: 80px;
+}
+
+.box31-sml1{
+    float: left;
+    width: 100%;
+}
+
+.box31-sml1 img{
+    float: left;
+    width: 100%;
+    height: 300px;
+}
+
+.box31-text1{
+    float: left;
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    line-height: 20px;
+    margin-top: 20px;
+}
+
+.spn3{
+    font-size: 16px;
+    color: rgb(61, 61, 61);
+}
+
+.box31-sml2{
+    float: left;
+    width: 100%;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.box31-sml2 i{
+    color: rgb(253, 194, 2);
+    font-size: 15px;
+    padding-left: 4px;
+}
+
+.box31-text2{
+    float: left;
+    width: 100%;
+    font-size: 16px;
+    text-align: center;
+    color: rgb(70, 70, 70);
+}
+
+.spn4{
+    font-size: 18px;
+    color: black;
+}
+
+.slick-prev {
+    left: 540px;
+    background-color: rgb(255, 0, 81) !important;
+    width: 20px;
+    height: 20px;
+    border-radius: 20px;
+    z-index: 999;
+    top: auto;
+    bottom: 0px;
+}
+
+.slick-next {
+    right: 540px;
+      background-color: rgb(174, 174, 174) !important;
+    width: 20px;
+    height: 20px;
+    border-radius: 20px;
+    z-index: 999;
+      top: auto;
+    bottom: 0px;
+}
+
+.slick-prev:before{
+    content: '\f0d9';
+    font-family: fontawesome;
+    font-size: 15px;
+    color: white;
+}
+
+.slick-next:before{
+    content: '\f0da';
+    font-family: fontawesome;
+      font-size: 15px;
+    color: white;
+}
+
+
+.section2-bg2{
+    float: left;
+    width: 100%;
+    background-image: url(../images/bg.middle.cc);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.mainbox4{
+    float: left;
+    width: 100%;
+    margin-top: 100px;
+    margin-bottom: 150px;
+}
+
+.box4-text1{
+    float: left;
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+    }
+
+    .box4-text2{
+    float: left;
+    width: 100%;
+    text-align: center;
+    font-size: 16px;
+    }
+
+.box41{
+    float: left;
+    width: 30.9%;
+    margin-top: 50px;
+    background-color: white;
+}
+
+.box42{
+    float: left;
+    width: 30.9%;
+    margin-left: 40px;
+        margin-top: 50px;
+        background-color: white;
+}
+
+.box41-sml1{
+    float: left;
+    width: 100%;
+}
+
+.box41-sml1 img{
+    float: left;
+    width: 100%;
+}
+
+.box41-text1{
+    float: left;
+    width: 100%;
+    font-size: 18px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.box41-text2{
+    float: left;
+    width: 100%;
+    font-size: 14px;
+    margin-left: 30px;
+    color: rgb(129, 128, 128);
+}
+
+.box41-text3{   
+    float: left;
+    width: 100%;
+    font-size: 14px;
+    margin-left: 30px;
+    margin-top: 20px;
+    color: rgb(61, 61, 61);
+}
+
+.btn3{
+    border: none;
+    color: white;
+    background-color: rgb(255, 0, 81);
+    font-size: 12px;
+    padding: 12px 20px 12px 20px;
+    cursor: pointer;
+    margin-left: 40px;
+    transition: 0.5s;
+}
+
+.btn3:hover{
+    background-color: rgb(196, 194, 194);
+    color: rgb(255, 0, 81);
+}
+
+.box41-sml2{
+    float: left;
+    width: 50%;
+        margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.box41-in1{
+    float: right;
+    width: 20%;
+    margin-right: 30px;
+    margin-top: 15px;
+        border-left: 1px solid rgb(167, 167, 167);
+}
+
+.box41-in1 i{
+    font-size: 15px;
+    color: rgb(255, 0, 81);
+    padding-left: 20px;
+}
+
+.box41-in2{
+    float: right;
+    width: 20%;
+        margin-top: 15px;
+}
+
+.box41-in2 i{
+    font-size: 15px;
+    color: rgb(255, 0, 81);
+}
+
+.section3-bg3{
+    float: left;
+    width: 100%;
+    background-image: url(../images/fuul-bg.jhfu.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.m-section2{
+    float: left;
+    width: 100%;
+    background-color: white;
+    margin-top: -50px;
+      padding-left: 25px;
+    padding-right: 25px;
+        position: relative;
+    z-index: 999;
+    margin-bottom: -50px;
+}
+
+.mainbox5{
+    float: left;
+    width: 100%;
+    background-color: white;
+    margin-top: 50px;
+        border-bottom: 1px solid rgb(137, 137, 137);
+}
+
+.m-box51{
+    float: left;
+    width: 33.3%;
+}
+
+.box5-text1{
+    float: left;
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+.box51{
+    float: left;
+    width: 100%;
+        padding-bottom: 10px;
+padding-top: 10px;
+    border-bottom: 1px solid rgb(137, 137, 137);
+}
+
+.box52{
+    float: left;
+    width: 100%;
+        padding-bottom: 10px;
+padding-top: 10px;
+margin-bottom: 20px;
+}
+
+.box51-sml1{
+    float: left;
+    width: 30%;
+}
+
+.box51-sml1 img{
+    float: left;
+    width: 100%;
+    height: 120px;
+}
+
+.box51-sml2{
+    float: left;
+    width: 70%;
+    padding-left: 25px;
+}
+
+.box51-text1{
+    float: left;
+    width: 100%;
+    font-size: 18px;
+}
+
+.spn5{
+    color: rgb(145, 145, 145);
+    font-size: 17px;
+}
+
+.box51-icons{
+    float: left;
+    width: 100%;
+}
+
+.box51-icons i{
+        color: rgb(253, 194, 2);
+    font-size: 15px;
+    padding-left: 4px;
+}
+
+.box51-text2{
+        float: left;
+    width: 100%;
+    font-size: 16px;
+    color: rgb(70, 70, 70);
+    margin-top: 25px;
+}
+
+.spn6{
+        font-size: 18px;
+    color: rgb(255, 0, 81);
+}
+
+.box51-sml3{
+    float: left;
+    width: 85%;
+    margin-left: 27px;
+}
+
+.box51-sml3 img{
+    float: left;
+    width: 100%;
+}
+
+.box5-footer{
+    float: left;
+    width: 100%;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.box5-f-text1{
+    float: left;
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+}
+
+.box5-f-text2{
+    float: left;
+    width: 100%;
+    text-align: center;
+    font-size: 16px;
+}
+
+input{
+    width: 44%;
+    padding: 10px 10px 10px 10px;
+    background-color: white;
+    border: 1px solid rgb(131, 131, 131);
+    margin-left: 230px;
+    margin-top: 30px;
+}
+
+input:hover{
+        border: 1px solid rgb(7, 141, 244);
+box-shadow: 0px 0px 10px rgba(239, 8, 105, 0.466);
+}
+
+.btn4{
+        border: none;
+    color: white;
+    background-color: rgb(255, 0, 81);
+    font-size: 12px;
+    padding: 12px 20px 12px 20px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.btn4:hover{
+background-color: rgb(139, 219, 243);
+color: rgb(255, 0, 81);
+}
+
+.section3{
+    float: left;
+    width: 100%;
+    background-color: rgb(237, 237, 237);
+}
+
+.mainbox6{
+    float: left;
+    width: 100%;
+    margin-top: 120px;
+    margin-bottom: 50px;
+}
+
+.mainbox6 img{
+    float: left;
+    width: 100%;
+}
+
+.section4{
+    float: left;
+    width: 100%;
+    background-image: url(../images/fuul-bg.jhfu.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.footer{
+    float: left;
+    width: 100%;
+    background-color: rgba(255, 0, 81, 0.872);
+}
+
+.mainbox7{
+    float: left;
+    width: 100%;
+    margin-top: 50px;
+    margin-bottom: 70px;
+}
+
+.box71{
+    float: left;
+    width: 30%;
+}
+
+.box72{
+    float: left;
+    width: 20%;
+}
+
+.box71-text1{
+    float: left;
+    width: 100%;
+    font-size: 20px;
+    color: white;
+}
+
+.box71-text2{
+    float: left;
+    width: 100%;
+    font-size: 15px;
+    color: white;
+    line-height: 24px;
+    margin-top: 30px;
+}
+
+.box71-text3{
+    float: left;
+    width: 100%;
+    font-size: 15px;
+    color: white;
+    margin-top: 30px;
+}
+
+.box71-text3 i{
+    color: white;
+    padding-right: 10px ;
+}
+
+.box71-text4{
+    float: left;
+    width: 100%;
+    font-size: 15px;
+    color: white;
+    margin-top: 10px;
+    transition: 0.5s;
+}
+
+.box71-text4:hover a{
+    color: blue;
+}
+
+.box71-text4 i{
+    color: white;
+    padding-right: 10px ;
+}
+
+.box71-text4 a{
+    text-decoration: none;
+    color: white;
+}
+ 
+.box72 ul{
+    float: left;
+    width: 100%;
+    font-size: 15px;
+    margin-top: 30px;
+    line-height: 35px;
+}
+
+.box72 ul li{
+    list-style: none;
+}
+
+.box72 ul li a{
+    text-decoration: none;
+    color: white;
+    transition: 0.5s;
+}
+
+.box72 ul li a:hover{
+    color: blue;
+}
+
+.box71-sml1{
+    float: left;
+    width: 50%;
+    margin-top: 20px;
+}
+
+.box71-text5{
+    float: left;
+    width: 100%;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.box71-text5 i{
+    padding-right: 10px;
+}
+
+.box71-text5 a{
+    text-decoration: none;
+    color: white;
+    transition: 0.5s;
+}
+
+.box71-text5 a:hover{
+    color: blue;
+}
+
+.box71-text6{
+    float: left;
+    width: 100%;
+    font-size: 20px;
+    color: white;
+    margin-top: 30px;
+}
+
+
+.box71-sml2{
+    float: left;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.box71-sml2 i{
+    font-size: 20px;
+    padding-right: 10px;
+}
+
+
+.box71-sml2 i a{
+    text-decoration: none;
+ background-color: rgb(150, 150, 150);
+}
+
+.box7-text1{
+    float: left;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.box7-text1 ul{
+    float: left;
+    width: 100%;
+    font-size: 15px;
+    text-align: center;
+}
+
+.box7-text1 ul li{
+    display: inline-block;
+    padding-right: 30px;
+}
+
+.box7-text1 ul li a{
+    text-decoration: none;
+    color: white;
+    transition: 0.5s;
+}
+
+.box7-text1 ul li a:hover{
+    color: blue;
+}
+
+.box7-text2{
+    float: left;
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.box7-text2 a{
+    text-decoration: none;
+    color: white;
+    transition: 0.5s;
+}
+
+.box7-text2 a:hover{
+    color: blue;
+}
